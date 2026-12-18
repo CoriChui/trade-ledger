@@ -33,4 +33,4 @@ Unit tests for parsing, duplicates, FX fallback and FIFO, plus a golden-file tes
 
 ## Time spent
 
-About 2.5 hours, with an AI coding assistant (Claude Code) for most of the typing. I checked the edge cases against the raw files and the FIFO math in tests.
+About 25 minutes: data downloaded at 14:36, first push at 15:00 (2026-12-18, UTC+5). Built with an AI coding assistant (Claude Code). I checked the edge cases against the raw files, cross-checked the outputs against an independent re-implementation of the spec, and covered the FIFO math in tests. The fixes listed above (comma and NaN handling, broken fills, clean errors) and CI came after that check, in the same session.
